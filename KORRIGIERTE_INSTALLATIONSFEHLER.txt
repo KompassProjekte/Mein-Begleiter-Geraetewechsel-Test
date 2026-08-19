@@ -1,0 +1,25 @@
+MEIN BEGLEITER 1.8.5 – KORREKTUREN GERÄTEWECHSEL
+
+1. Der ältere, intern noch als Version 1.4 bezeichnete Übertragungsansatz wurde
+   nicht unverändert freigeschaltet, sondern auf Version 1.8.5 bereinigt.
+2. Die fehleranfällige Erkennung der öffentlichen Ausgabe über den Seitentitel
+   wurde durch eine eindeutige Ausgabenkennung ersetzt.
+3. Sicherungsformat, App-Version und Datenstruktur werden getrennt geprüft.
+4. Der vollständige Inhalt wird mit AES-256-GCM authentifiziert verschlüsselt.
+5. Für jede Datei werden ein neuer Salt und Initialisierungswert erzeugt.
+6. Kennwörter werden nicht gespeichert; Mindestlänge und Stärkeprüfung wurden
+   ergänzt.
+7. Dokumentenmappen und Originalseiten sind beim sicheren Gerätewechsel
+   verpflichtend enthalten.
+8. Dateigröße, freier Browser-Speicher, Datenstruktur, Dokumentgrößen und
+   Mengen werden vor beziehungsweise nach dem Einlesen geprüft.
+9. Vor dem Ersetzen wird eine verschlüsselte Rücksicherung heruntergeladen und
+   deren Speicherung ausdrücklich bestätigt.
+10. Schlägt die Übernahme fehl, werden lokale Daten und Dokumente aus dem
+    Arbeitsspeicher-Snapshot zurückgerollt.
+11. Nach erfolgreichem Wechsel wird ein datensparsames Prüfprotokoll erzeugt.
+12. Eine unsichere Zusammenführung wurde bewusst nicht implementiert.
+13. Der PWA-Cache wurde auf Version 1.8.5 erhöht.
+14. Für die getrennte GitHub-Testadresse wurden eigene Kennungen für
+    localStorage, IndexedDB, Manifest, PWA-Scope und Service-Worker-Cache
+    vergeben. Dadurch bleibt Version 1.8.4 im selben Browser unberührt.

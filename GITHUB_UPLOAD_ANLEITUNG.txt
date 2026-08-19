@@ -1,0 +1,30 @@
+GITHUB-UPLOAD – GETRENNTE TESTADRESSE FÜR MEIN BEGLEITER 1.8.5
+
+1. Das bisherige Repository Mein-Begleiter-Praxistest NICHT verändern.
+2. Bei GitHub ein neues ÖFFENTLICHES Repository mit exakt diesem Namen anlegen:
+   Mein-Begleiter-Geraetewechsel-Test
+3. Das Repository zunächst leer anlegen. README, .gitignore und Lizenz müssen
+   beim Anlegen nicht zusätzlich erzeugt werden.
+4. Den vollständigen Inhalt dieses Paketordners in das Hauptverzeichnis des
+   neuen Repositorys hochladen.
+5. Die Ordnerstruktur beibehalten. Die fünf Bilddateien müssen unter /icons/
+   liegen. index.html, manifest.webmanifest, service-worker.js und offline.html
+   müssen direkt im Hauptverzeichnis liegen.
+6. Die Änderungen in den Hauptzweig übernehmen.
+7. Unter Einstellungen → Pages als Quelle „Deploy from a branch“, den
+   Hauptzweig und den Ordner /(root) auswählen und speichern.
+8. Warten, bis GitHub Pages die Bereitstellung abgeschlossen hat.
+9. Die getrennte Testadresse öffnen:
+   https://kompassprojekte.github.io/Mein-Begleiter-Geraetewechsel-Test/
+10. Prüfen, ob „Version 1.8.5 PWA – Sicherer Gerätewechsel-Test“ erscheint.
+
+DIE BISHERIGE PRAXISTEST-ADRESSE BLEIBT UNVERÄNDERT
+https://kompassprojekte.github.io/Mein-Begleiter-Praxistest/
+
+NIEMALS HOCHLADEN
+- .mbg-Sicherungsdateien
+- persönliche Sicherungen
+- Prüfprotokolle aus einem persönlichen Gerätewechsel
+- Gesundheitsdokumente oder Testdateien mit echten Angaben
+
+Nach dem Upload zuerst ausschließlich mit erfundenen Testdaten prüfen.

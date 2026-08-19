@@ -1,0 +1,23 @@
+TECHNISCHE TRENNUNG DER BEIDEN TESTVERSIONEN
+
+Version 1.8.4 – öffentlicher Praxistest
+Repository: Mein-Begleiter-Praxistest
+Adresse: https://kompassprojekte.github.io/Mein-Begleiter-Praxistest/
+
+Version 1.8.5 – sicherer Gerätewechsel-Test
+Repository: Mein-Begleiter-Geraetewechsel-Test
+Adresse: https://kompassprojekte.github.io/Mein-Begleiter-Geraetewechsel-Test/
+
+FÜR VERSION 1.8.5 GETRENNT
+- Repository und GitHub-Pages-Unteradresse
+- Manifest-ID, Startadresse und Gültigkeitsbereich
+- Service-Worker-Gültigkeitsbereich und Cachekennung
+- localStorage-Schlüssel für Einträge und Einstellungen
+- IndexedDB-Datenbank für Dokumentenmappen
+- Erststarthinweis und Gerätewechselstatus
+- installierter App-Name „MB Wechsel“
+
+Damit kann Version 1.8.5 im selben Browser neben Version 1.8.4 verwendet werden,
+ohne deren lokalen Datenbestand oder Dokumentenablage zu übernehmen oder zu
+verändern. Daten gelangen nur über eine bewusst erstellte und eingelesene
+verschlüsselte .mbg-Sicherung von einem Bestand in den anderen.
