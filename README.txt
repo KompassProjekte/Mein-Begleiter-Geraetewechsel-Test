@@ -1,5 +1,5 @@
 MEIN BEGLEITER
-Version 1.8.5 PWA – Sicherer Gerätewechsel-Test
+Version 1.8.5.1 PWA – Gerätewechsel Downloadfix
 Stand: 19.08.2026
 
 ZWECK
@@ -29,6 +29,8 @@ technisch von der Version 1.8.4 getrennt.
 
 INHALT
 - vollständige PWA
+- Android-Downloadfix: leere Zielgeräte benötigen keine inhaltslose Rücksicherung
+- bei vorhandenen Zieldaten getrennte Schritte für Rücksicherung und Übernahme
 - verschlüsselter Gerätewechsel mit AES-256-GCM
 - vollständige Übernahme von lokalen Einträgen und IndexedDB-Dokumenten
 - verschlüsselte Rücksicherung vor dem Ersetzen

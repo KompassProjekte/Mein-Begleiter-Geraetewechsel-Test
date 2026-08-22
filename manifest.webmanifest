@@ -2,7 +2,7 @@
   "id": "/Mein-Begleiter-Geraetewechsel-Test/",
   "name": "Mein Begleiter – Gerätewechsel-Test",
   "short_name": "MB Wechsel",
-  "description": "Mein Begleiter 1.8.5: verschlüsselter, bewusst ausgelöster Gerätewechsel. Alle Daten bleiben lokal, sofern Sie keine Sicherungsdatei erstellen.",
+  "description": "Mein Begleiter 1.8.5.1: Android-Downloadfix für den verschlüsselten, bewusst ausgelösten Gerätewechsel.",
   "lang": "de-DE",
   "dir": "ltr",
   "start_url": "/Mein-Begleiter-Geraetewechsel-Test/?source=pwa",

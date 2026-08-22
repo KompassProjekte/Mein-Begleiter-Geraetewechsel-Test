@@ -1,4 +1,4 @@
-const CACHE = 'mein-begleiter-geraetewechsel-cache-v1-8-5';
+const CACHE = 'mein-begleiter-geraetewechsel-cache-v1-8-5-1';
 const BASIS = '/Mein-Begleiter-Geraetewechsel-Test/';
 const PFLICHTDATEIEN = [
   BASIS,

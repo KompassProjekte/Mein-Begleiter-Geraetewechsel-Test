@@ -1,0 +1,26 @@
+MEIN BEGLEITER 1.8.5.1 – ANDROID-DOWNLOADFIX
+
+Feststellung im praktischen Test am 19.08.2026:
+Die verschlüsselte PC-Sicherung wurde auf dem Android-Gerät erfolgreich
+entschlüsselt und vollständig geprüft. Das Zielgerät enthielt 0 Einträge und
+0 Dokumentenmappen. Trotzdem verlangte Version 1.8.5 eine automatische
+Rücksicherung. Der mobile Browser speicherte diesen zweiten Download nicht;
+der Schutzmechanismus brach die Übernahme korrekt ab und ersetzte keine Daten.
+
+KORREKTUR
+1. Ein vollständig leerer Zielbestand wird über alle Datenbereiche und die
+   Dokumentendatenbank festgestellt.
+2. Bei einem leeren Zielgerät ist keine inhaltslose Rücksicherung erforderlich.
+   Nach Bestätigung darf die geprüfte Sicherung direkt übernommen werden.
+3. Bei vorhandenen Zieldaten bleiben Rücksicherungen verpflichtend.
+4. Rücksicherung und Datenübernahme sind zwei getrennte Benutzeraktionen.
+5. Die verschlüsselte Rücksicherung wird vorab im Arbeitsspeicher vorbereitet.
+   Der eigentliche Speicherdialog beginnt dadurch unmittelbar mit dem bewussten
+   Klick auf „Rücksicherung herunterladen“.
+6. Erst nach bestätigtem Download wird der zweite Knopf
+   „Geprüfte Sicherung jetzt übernehmen“ freigegeben.
+7. Die vorhandene .mbg-Datei aus Version 1.8.5 bleibt kompatibel.
+8. Cache- und Versionskennung wurden auf 1.8.5.1 erhöht.
+
+Nicht verändert wurden Verschlüsselungsverfahren, Datenstruktur, fachliche
+Funktionen und die technische Trennung von Version 1.8.4.

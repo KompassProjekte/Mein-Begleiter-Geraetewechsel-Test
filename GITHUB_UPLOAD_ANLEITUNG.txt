@@ -16,7 +16,7 @@ GITHUB-UPLOAD – GETRENNTE TESTADRESSE FÜR MEIN BEGLEITER 1.8.5
 8. Warten, bis GitHub Pages die Bereitstellung abgeschlossen hat.
 9. Die getrennte Testadresse öffnen:
    https://kompassprojekte.github.io/Mein-Begleiter-Geraetewechsel-Test/
-10. Prüfen, ob „Version 1.8.5 PWA – Sicherer Gerätewechsel-Test“ erscheint.
+10. Prüfen, ob „Version 1.8.5.1 PWA – Gerätewechsel Downloadfix“ erscheint.
 
 DIE BISHERIGE PRAXISTEST-ADRESSE BLEIBT UNVERÄNDERT
 https://kompassprojekte.github.io/Mein-Begleiter-Praxistest/
